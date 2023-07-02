@@ -29,7 +29,7 @@ A library management system is a software application designed to automate and s
 
 **Security and Access Control**: The system implements security measures to protect library resources and ensure authorized access. It may include features such as user authentication, role-based access control, and the ability to define user permissions. Security features help safeguard confidential member information and prevent unauthorized use of library resources.  
 
-
+**Email Service:** 
 
 ## Section 2: Project Proposal
 [Proposal](https://docs.google.com/presentation/d/1bjo0X7-g7HjcyTVlPGrcNTorgz1pPB7G/edit?usp=sharing&ouid=117382953525489002044&rtpof=true&sd=true )  
