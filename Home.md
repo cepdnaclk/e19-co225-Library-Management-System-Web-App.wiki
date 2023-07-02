@@ -29,7 +29,7 @@ A library management system is a software application designed to automate and s
 
 **Security and Access Control**: The system implements security measures to protect library resources and ensure authorized access. It may include features such as user authentication, role-based access control, and the ability to define user permissions. Security features help safeguard confidential member information and prevent unauthorized use of library resources.  
 
-**Email Service:** 
+**Email Service**: The email service implemented in the library management system enables seamless communication and efficient interaction with library members. It is designed to provide a reliable and feature-rich platform for sending and receiving.The email service offers the ability to schedule email delivery. This feature is particularly useful for sending due date reminders, overdue notices, or other time-sensitive communications. Users can specify the date and time for email delivery, ensuring that messages reach recipients at the desired time.
 
 ## Section 2: Project Proposal
 [Proposal](https://docs.google.com/presentation/d/1bjo0X7-g7HjcyTVlPGrcNTorgz1pPB7G/edit?usp=sharing&ouid=117382953525489002044&rtpof=true&sd=true )  
